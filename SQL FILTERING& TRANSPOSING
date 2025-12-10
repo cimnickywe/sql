@@ -1,0 +1,17 @@
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT,
+    profession VARCHAR(50)
+);
+INSERT INTO students (name, age, profession) VALUES
+('Nicky', 26, 'Doctor'),
+('Sim', 25, 'Designer'),
+('Siyanda', 28, 'Nurse'),
+('Odwa', 27, 'Engineer');
+
+SELECT * FROM students;
+
+SELECT * FROM students
+WHERE age > 26
+ORDER BY age ASC;
